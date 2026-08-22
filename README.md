@@ -3,7 +3,7 @@
 ## FASE 1 — enigma1.txt
 
 ### O que o jogador vê
-Uma charada em prosa com "três testemunhas" (sem nomeá-las) que
+Uma charada em prosa com três testemunhas que
 representam três dados numéricos reais do campus:
 
 - **Testemunha 1** = andares do prédio "Titanic": **3**
