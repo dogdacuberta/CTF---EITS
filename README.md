@@ -1,10 +1,4 @@
-# CTF-EITS
-
-# GABARITO
-
-# Gabarito — CTF
-
-## Estrutura final dos arquivos
+# CTF-EITS / GABARITO
 
 ## FASE 1 — enigma1.txt
 
