@@ -97,7 +97,7 @@ Tiradentes foi enforcado em **21 de abril de 1792** (fato histórico:
 Dia de Tiradentes, feriado nacional brasileiro em 21/04).
 Concatenando dia+mês+ano: **21041792**.
 
-## FASE 3 — capitulo_final.zip (senha 21041792)
+## FASE 3 — flag.zip (senha 21041792)
 
 Contém flag.txt com a flag literal:
 
