@@ -104,4 +104,4 @@ Contém flag.txt com a flag literal:
 EITS{c1Fr4_D3_V1gEN3Re_&_pl4yf4IR}
 
 ## Pretensões
-Avaliar o raciocinio lógico e interpretação de texto do jogador, fazendo referência à elementos clássicos eacheanos que NECESSITAM de pesquisas e vivências, além de avaliar conhecimentos básicos sobre alguns algoritmos de criptografia e conversão de base64.
+Avaliar o raciocinio lógico e interpretação textual/matemática do jogador, fazendo referência à elementos clássicos eacheanos que NECESSITAM de pesquisas e vivências, além de avaliar conhecimentos básicos sobre alguns algoritmos de criptografia e conversão de base64.
