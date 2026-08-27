@@ -7,8 +7,6 @@ para tentar lê-lo. A maneira pensada para este desafio foi inspecionar a págin
 perfeita, e após isso, conseguir o link através de um escaneio pelo celular. Porém, 
 pode haver outras maneiras: o importante é conseguir acesso ao link que contém o desafio.
 
-Tal link direciona para o desafio upado no drive.
-
 ## FASE 1 — enigma1.txt
 
 ### O que o jogador vê
@@ -67,7 +65,7 @@ conjurados usavam codinomes e cifras, e foram traídos por um dos
 próprios integrantes em troca de perdão (referência a Joaquim
 Silvério dos Reis) ).
 
-Em seguida, descreve — sem nomear as cifras — duas camadas
+Em seguida, descreve (sem nomear as cifras) duas camadas
 sobrepostas:
 - **"O relógio"** = Vigenère (mesma metáfora do enigma1.txt, camada
   externa).
