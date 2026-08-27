@@ -1,5 +1,14 @@
 # CTF-EITS / GABARITO
 
+## FASE 0 - QR CODE
+
+Após o jogador conseguir localizar a imagem upada no Google Maps e encontrar o QR Code da imagem, ele pode usar a ferramenta que preferir
+para tentar lê-lo. A maneira pensada para este desafio foi inspecionar a página e remover alguns elementos do HTML para conseguir ter uma visualização
+perfeita, e após isso, conseguir o link através de um escaneio pelo celular. Porém, 
+pode haver outras maneiras: o importante é conseguir acesso ao link que contém o desafio.
+
+Tal link direciona para o desafio upado no drive.
+
 ## FASE 1 — enigma1.txt
 
 ### O que o jogador vê
